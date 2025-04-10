@@ -1,0 +1,1 @@
+Unser Vorstand besteht aus einer Gruppe von Tanzbegeisterten, die den Verein mit Leidenschaft und Engagement leiten.  Wir haben Idiomadanza e.V. gemeinsam gegründet und setzen uns dafür ein, unsere Vision von Tanz als verbindende Kraft zu verwirklichen.
