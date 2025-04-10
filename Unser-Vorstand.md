@@ -1,1 +1,5 @@
 Unser Vorstand besteht aus einer Gruppe von Tanzbegeisterten, die den Verein mit Leidenschaft und Engagement leiten.  Wir haben Idiomadanza e.V. gemeinsam gegründet und setzen uns dafür ein, unsere Vision von Tanz als verbindende Kraft zu verwirklichen.
+
+## Aufgaben und Verantwortlichkeiten des Vorstands
+
+Der Vorstand von Idiomadanza e.V. besteht aus einem engagierten Team, das sich aus dem Vorstandsvorsitzenden, dem Kassenwart und dem Schriftführer zusammensetzt. Jeder von uns bringt seine spezifischen Fähigkeiten ein, um den Verein voranzubringen: Der Vorstandsvorsitzende koordiniert die Vereinsaktivitäten, der Kassenwart verwaltet die Finanzen, und der Schriftführer dokumentiert die Vereinsarbeit. Durch enge Zusammenarbeit stellen wir sicher, dass Idiomadanza e.V. ein lebendiger und gut organisierter Verein ist.
